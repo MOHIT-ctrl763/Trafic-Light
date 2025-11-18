@@ -1,0 +1,46 @@
+ body {
+      background: #1e1e1e;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      font-family: sans-serif;
+    }
+
+    .traffic-light {
+      background: #222;
+      width: 200px;
+      height: 360px;
+      border-radius: 30px;
+      padding: 15px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      justify-content: space-between;
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+    }
+
+    .light {
+      width: 120px;
+      height: 120px;
+      background: #333;
+      border-radius: 50%;
+      margin: auto;
+      box-shadow: 0 0 10px #000 inset;
+      transition: background 0.5s, box-shadow 0.5s;
+    }
+
+    .red.active {
+      background: red;
+      box-shadow: 0 0 30px red;
+    }
+
+    .yellow.active {
+      background: yellow;
+      box-shadow: 0 0 30px yellow;
+    }
+
+    .green.active {
+      background: limegreen;
+      box-shadow: 0 0 30px limegreen;
+    }
